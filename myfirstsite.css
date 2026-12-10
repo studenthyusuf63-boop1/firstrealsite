@@ -1,0 +1,17 @@
+.School {padding: 10px;  background-color: white;}
+.flexlayer1 {display: flex;}
+.flexlayer2 {display: flex;}
+.flexlayer3 {display: flex;}
+.flexlayer4 {display: flex;}
+img { padding-left: 120px; padding-top: 150px; }
+.yes {padding: 2px; padding-left: 10px; padding-top: 20px; height: 200px; width: 240px;}
+.no {padding: 2px; padding-left: 10px; padding-top: 20px; }
+h2{color: white; text-align: center; background-color: teal;}
+p {color: white; text-align: center; font-size: 30px;}
+q {color: white; font-size: 15px; font-family: Georgia, 'Times New Roman', Times, serif}
+a {color: gold;  font-size: 20px;}
+.bar {font-size: 20px; margin-left: 650px; margin-bottom: 40px; color: white; background-color: darkcyan; width: 600px; height: 30px; } 
+.one {flex: 1; margin-right: 300px; margin-left: 150px;  margin-bottom: 40px; color: white; background-color: crimson; width: 600px; height: 600px;} 
+.two {flex: 1; margin-right: 300px; margin-left: 100px;  margin-bottom: 40px; color: white; background-color: crimson; width: 600px; height: 600px;} 
+.three {flex: 2; margin-right: 300px; margin-left: 150px;  margin-bottom: 40px; color: white; background-color: crimson; width: 600px; height: 600px;} 
+.fourth {flex: 2; margin-right: 300px; margin-left: 100px;  margin-bottom: 40px; color: white; background-color: crimson; width: 600px; height: 600px;} 
